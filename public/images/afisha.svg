@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -6 640 566" fill="#17151c">
+  <defs>
+    <path id="spark" d="M0 -50Q6 -6 42 0Q6 6 0 50Q-6 6 -42 0Q-6 -6 0 -50"/>
+    <path id="stub" d="M0 0H415V71a19 19 0 0 0 0 38V180H0V109a19 19 0 0 0 0-38Z"/>
+    <pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse"><circle r=".9" cx="1" cy="1"/></pattern>
+  </defs>
+  <g transform="translate(365 218) rotate(16)">
+    <circle r="212"/>
+    <path fill="#343239" d="M0 0L-181 -104A209 209 0 0 1 -84 -191ZM0 0L181 104A209 209 0 0 1 84 191Z"/>
+    <g fill="none" stroke="#aaa7b5" stroke-width=".7" opacity=".65">
+      <circle r="94"/>
+      <circle r="98"/>
+      <circle r="102"/>
+      <circle r="106"/>
+      <circle r="110"/>
+      <circle r="114"/>
+      <circle r="122"/>
+      <circle r="126"/>
+      <circle r="130"/>
+      <circle r="134"/>
+      <circle r="138"/>
+      <circle r="142"/>
+      <circle r="146"/>
+      <circle r="154"/>
+      <circle r="158"/>
+      <circle r="162"/>
+      <circle r="166"/>
+      <circle r="170"/>
+      <circle r="174"/>
+      <circle r="178"/>
+      <circle r="186"/>
+      <circle r="190"/>
+      <circle r="194"/>
+      <circle r="198"/>
+      <circle r="202"/>
+      <circle r="206"/>
+    </g>
+    <circle r="87" fill="#ff86c1"/>
+    <g transform="rotate(-32)">
+      <ellipse cx="-24" cy="-21" rx="8" ry="20"/><ellipse cx="22" cy="-21" rx="8" ry="20"/>
+      <circle r="6"/>
+      <path d="M-50 13C-31 70 30 70 50 13M-57 18l14 -9M43 9l14 9" stroke="#17151c" stroke-width="7" stroke-linecap="round" fill="none"/>
+    </g>
+  </g>
+  <use href="#spark" transform="translate(103 143) rotate(-12) scale(1.25)"/>
+  <use href="#spark" transform="translate(55 202) scale(.5)" fill="white"/>
+  <use href="#spark" transform="translate(551 67) scale(.76)" fill="white"/>
+  <use href="#spark" transform="translate(563 423) rotate(12)"/>
+  <path d="M151 64L133 24M175 69L181 36M131 83L106 73" fill="none" stroke="#17151c" stroke-linecap="round" stroke-width="7"/>
+  <g transform="translate(21 320) rotate(-14 207 90)">
+    <use href="#stub" x="6" y="9"/>
+    <use href="#stub" fill="#ffdf45" stroke="#17151c" stroke-width="4"/>
+    <path d="M309 1V179" stroke="#17151c" stroke-dasharray="7 6" stroke-width="3"/>
+    <path d="M36 47H282M36 135H282" stroke="#17151c" stroke-width="2"/>
+    <g font-family="Arial,sans-serif" font-weight="900">
+      <text x="34" y="121" font-size="87" textLength="250" lengthAdjust="spacingAndGlyphs" stroke="#17151c" stroke-width="3">БИЛЕТ</text>
+      <text x="36" y="32" font-size="16" letter-spacing="1.2">БИЛЕТЫ — И ТОЧКА</text>
+      <text x="36" y="160" font-size="15" letter-spacing="2">№ 001</text>
+      <text x="282" y="160" text-anchor="end" font-size="15" letter-spacing="2">ВХОДНОЙ</text>
+    </g>
+    <path d="M266 9L270 20L282 20L273 27L277 38L266 31L256 38L260 27L251 20L263 20Z"/>
+    <path stroke="#17151c" stroke-width="52" stroke-dasharray="3 2 1 2 4 3 2 1 6 2 1 3 2 3 4 2" d="M359 20V160"/>
+    <path fill="url(#dots)" opacity=".4" d="M284 0H306V180H284Z"/>
+  </g>
+</svg>
